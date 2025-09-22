@@ -1,0 +1,57 @@
+[en]
+PATHFINDER_HARDWAY_NOT_EXT = PATHFINDER: No hardways for this map.
+PATHFINDER_HARDWAY_LOADED = PATHFINDER: %i hardways're loaded.
+
+MENU_MAIN_TITLE = NPC HardMenu
+MENU_MAIN_ITEM_WAYS = Waypoint editor.
+MENU_MAIN_ITEM_SPAWNS = Spawn editor.
+
+MENU_SPAWNS_TITLE = Spawns editor ( %i / %i )
+MENU_SPAWNS_ITEM_ADD = Create new spawns.
+MENU_SPAWNS_ITEM_EDIT = Edit saved spawns.
+MENU_SPAWNS_ITEM_SAVE = Save current spawns.
+MENU_SPAWNS_ITEM_LOAD = Load saved spawns.
+MENU_SPAWNS_ITEM_DEL = Delete all spawns.
+
+MENU_SPAWNS_ADD_TITLE = New spawn ( %i / %i )
+MENU_SPAWNS_ADD_ITEM_ADD = Create new one.
+MENU_SPAWNS_ADD_ITEM_DEL = Delete selected spawn.
+
+NOTICE_MAX_SPAWNS = Maximum spawns're created!
+NOTICE_SPAWNS_DIST = Too short distance to create!
+NOTICE_SPAWNS_NOTVALUE = No spawns'we loaded
+NOTICE_SAVESPAWN_COMPLETE = Saving is done.
+NOTICE_FILE_EXIT = No 
+NOTICE_LOADSPAWN_COMPLETE = Cant load file ( not exists ).
+
+MENU_SPAWNS_EDIT_TITLE = Edit spawns
+MENU_SPAWNS_EDIT_ITEM_BACK = Back
+MENU_SPAWNS_EDIT_ITEM_NEXT = Next
+MENU_SPAWNS_EDIT_ITEM_EDIT = Edit
+MENU_SPAWNS_EDIT_ITEM_DEL = Delete
+
+MENU_WAYS_TITLE = Waypoint editor  ( %i / %i )
+MENU_WAYS_ITEM_ADD = Waypoint creator
+MENU_WAYS_ITEM_EDIT = Waypoint editor
+MENU_WAYS_ITEM_SAVE = Save
+MENU_WAYS_ITEM_LOAD = Load
+MENU_WAYS_ITEM_DEL = Delete
+NOTICE_MAX_WAYS = Too many waypoints were created!
+
+MENU_WAYS_ADD_TITLE = Waypoint creator ( %i / %i )
+MENU_WAYS_ADD_ITEM_ADD = Create
+MENU_WAYS_ADD_ITEM_DEL = Delete current
+MENU_WAYS_ADD_ITEM_DEL_ALL = Delete all points
+MENU_WAYS_ADD_ITEM_SAVE = Save.
+
+MENU_WAYS_EDIT_ITEM_BACK = Previous.
+MENU_WAYS_EDIT_ITEM_NEXT = Next.
+MENU_WAYS_EDIT_ITEM_EDIT = Edit this one.
+MENU_WAYS_EDIT_ITEM_DEL = Delete this one.
+
+MENU_POINTS_EDIT_TITLE = Spawns editor ( %i / %i )
+MENU_POINTS_EDIT_ITEM_BACK = Previous.
+MENU_POINTS_EDIT_ITEM_NEXT = Next.
+MENU_POINTS_EDIT_ITEM_EDIT = Edit this one.
+MENU_POINTS_EDIT_ITEM_DEL =  Delete this one.
+MENU_POINTS_EDIT_ITEM_INSERT = Insert one.

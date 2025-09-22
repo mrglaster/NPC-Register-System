@@ -1,0 +1,65 @@
+[en]
+SHOP_TITLE = Шопменю3
+SHOP_FALSE = !g[%s] !yТакой предмет не найден..
+SHOP_TITLE_ALL = Экстра предметы для всех
+SHOP_TITLE_VIP = Экстра предметы для VIP
+SHOP_BOUGHT = !g[%s] !yТы успешно купил *!b%s!y* за !g%i!
+SHOP_BOUGHT_TIP = !b*%s!y
+SHOP_NO_MONEY = !g[%s] !yНедостаточно средств, чтобы купить !g%s! ( %i надо )
+SHOP_NOT_ALIVE = !g[%s] !yНеобходимо быть живым!
+SHOP_CANT = !g[%s] !yНельзя приобрести !g%s!y сейчас..
+
+SHOP_SUPERTOME = Дверний том знаний
+SHOP_SUPERTOME_TIP = Куча опыта!
+SHOP_SUPERTOME_TIP_USED = !y%s Ты приобрёл [ !g%s!y ]. !rПолученно %d опыта.
+
+
+SHOP_EXO = Экзоскелет
+
+SHOP_ZOMBIE = Инфекция
+SHOP_ZOMBIE_HUD = %s заражен!!!
+SHOP_BOUGHT_ZOMBIE = !y[ !t%s!y ] !gМмм, !rсвежее!g мясо!!!
+
+SHOP_LUGER = Люгер
+SHOP_LUGER_TIP = Пистолет
+
+SHOP_PLASMA = Плазма-пушка
+SHOP_PLASMA_TIP = Из UT
+
+SHOP_BOW = Арбалет
+SHOP_BOW_TIP = Огненный
+SHOP_BOW_ALREADY = Ты уже приобрёл %s!
+
+SHOP_GM4A1 = Золотая M4A1
+SHOP_GM4A1_TIP = Улучшенная
+
+SHOP_AT4 = Базука AT4
+SHOP_AT4_TIP = Самонаводка
+
+SHOP_STEALTH = Стелс-режим
+SHOP_STEALTH_TIP = Невидимость
+SHOP_STEALTH_TIP_ACTIVATED = !g[%s] !yТы полностью невидим на !g%i!y секунд!
+SHOP_STEALTH_TIP_DEACTIVATED = !g[%s] !yТы снова !gвидимый!y!
+
+
+SHOP_HEADSHOOTER = +100%% меткости
+SHOP_HEADSHOOTER_TIP = Весь урон в голову
+SHOP_HEADSHOOTER_TIP_USE = Нажми [Е] для активации меткости!
+SHOP_HEADSHOOTER_TIP_USING = 100%% меткости ( осталось %i сек. )
+SHOP_HEADSHOOTER_TIP_DISABLED = Ваша меткость стала обычной..
+
+
+SHOP_KNOCKBOMB = Мощная бомба
+SHOP_KNOCKBOMB_TIP = Разбрасывает людей
+SHOP_SVDEX = SVD с подстволкой
+SHOP_SVDEX_TIP = MOUSE2 - Подствол
+SHOP_SVDEX_NO_AMMO = [ Нет зарядов ]
+SHOP_SVDEX_NO_AMMO_SWITCH = [ Нет зарядов, смените режим! ]
+SHOP_SVDEX_RELOADING = [ Перезарядка.. ]
+SHOP_SVDEX_TYPE1 = [ SVD - режим обычной стрельбы ]
+SHOP_SVDEX_TYPE2 = [ SVD - режим подствольника ]
+SHOP_SVDEX_AMMOSHOW = Заряды подствольника: %i/%i
+
+
+SHOP_MEDKIT = Аптечка
+SHOP_MEDKIT_TIP = Исцеляет %i хп.

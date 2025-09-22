@@ -1,0 +1,129 @@
+[ru]
+STRIKE_DEFEAT = Вы проиграли! Смена карты..
+SURVIVAL_MODE_DEBUG = DEBUG MONITOR^nПостоянный спавн: %i/%i^nВолна#%i : создано %i ( %i к созданию )^nСложность: %i^nВсего создано: %i
+STRIKE_WAVE_LOBBY = Подготовка к началу игры. Осталось %i (сек)
+RESPAWN_USER_IN = Возрождение через %i (сек)
+HUD_PLAYER = %i HP
+
+
+MENU_MAIN_TITLE = Главное меню
+MENU_MAIN_SHOPMENU3 = Чёрный рынок
+SHOP_TITLE = !y[!gЧёрный рынок!y]
+SHOP_FASTRESPAWN_HAVE = %s У вас уже есть даный предмет!
+SHOP_FASTRESPAWN = Жизнелюбие
+SHOP_FASTRESPAWN_TIP = Респ 30сек
+
+NEXT = Далее
+BACK = Назад
+EXIT = Выход
+
+MODE_0 = !g%s !yВыбран мод < Натиск зомби волн >.
+MODE_1 = !g%s !yВыбран мод < Продержись дольше всех >.
+
+STRIKE_WAVE = !g%s !yВы выдержали удар зомби! !gПолучено %i опыта!y!
+STRIKE_WAVE_HUD = О НЕТ! ЗОМБИ ЗАХВАТИЛИ СЕРВЕР!!!
+STRIKE_WAVE_COUNTER = Сила зомби возросла в %i раз(а)^nДо новой волны: %i
+STRIKE_WAVE_SURVIVE = ТЬМА НАБРАЛАСЬ СИЛЫ!^nВЫЖИВИТЕ ПОД ПОСТОЯННОЙ АТАКОЙ 3 МИНУТЫ!!!^n%s%d:%s%d:%s%d
+STRIKE_WAVE_WIN = ВЫ ПОБЕДИЛИ! ВСЕМ ИГРОКАМ +%i ОПЫТА!!^nВСЕМ ХЛЕБА И ЗРЕЛИЩ
+STRIKE_BOSS_WELCOME = БЕРЕГИТЕСЬ, НАДВИГАЕТСЯ УЖАС!
+STRIKE_BOSS_ANNOUNCER = Для окончания миссии загасите босса!^nЗагашено левых зомби: %i
+XP_HUD = АТАКА БЕЗДНЫ
+
+NRS_SURVIRAL_ROUND_INTRO = Продержитесь как можно дольше! За каждые 30 секунд выдаётся опыт! ( РЕСПАВН ОТКЛЮЧЕН )
+
+MENU_MAIN_GAME_TYPE = Выбери режим игры.
+MENU_MAIN_TITLE = Меню управления
+MENU_MAIN_ITEM_SPAWNS = Меню создания спавнов
+
+MENU_GTYPE_WAVE = Зомби нападют волнами.
+MENU_GTYPE_SURVIRAL = Борьба на выживание.
+
+MENU_GTYPE_WAVE_VOTED = [\r%i\y | \d%i\y ]Зомби нападют волнами.
+MENU_GTYPE_SURVIRAL_VOTED = [\r%i\y | \d%i\y ]Борьба на выживание.
+
+
+
+MENU_SPAWNS_TITLE = Управление спавнами ( Загружено %i/%i )
+MENU_SPAWNS_ITEM_ADD = Добавить спавны..
+MENU_SPAWNS_ITEM_EDIT = Редактировать спавны..
+MENU_SPAWNS_ITEM_SAVE = Сохранить спавны.
+MENU_SPAWNS_ITEM_LOAD = Загрузить спавны.
+MENU_SPAWNS_ITEM_DEL = Удалить спавны
+
+MENU_SPAWNS_ADD_TITLE = Создание спавнов ( Создано %i/%i )
+MENU_SPAWNS_ADD_ITEM_ADD = Создать зомби
+MENU_SPAWNS_ADD_ITEM_ADD_BOSS = Создать босса
+MENU_SPAWNS_ADD_ITEM_DEL = Удалить спавн
+
+NOTICE_MAX_SPAWNS = Максимум спавнов создано!
+NOTICE_SPAWNS_DIST = Нельзя сотворить здесь.
+NOTICE_SPAWNS_NOTVALUE = Нельзя удалить несуществующее.
+NOTICE_SAVESPAWN_COMPLETE = Успешно завершено!
+NOTICE_FILE_EXIT = Вы ещё не создавали спавны..
+NOTICE_LOADSPAWN_COMPLETE = Успешно загружено!
+NOTICE_CREATING_NOW = Функция в разработке..
+
+[en]
+STRIKE_DEFEAT = Вы проиграли! Смена карты..
+SURVIVAL_MODE_DEBUG = DEBUG MONITOR^nПостоянный спавн: %i/%i^nВолна#%i : создано %i ( %i к созданию )^nСложность: %i^nВсего создано: %i
+STRIKE_WAVE_LOBBY = Подготовка к началу игры. Осталось %i (сек)
+RESPAWN_USER_IN = Возрождение через %i (сек)
+HUD_PLAYER = %i HP
+
+
+MENU_MAIN_TITLE = Главное меню
+MENU_MAIN_SHOPMENU3 = Чёрный рынок
+SHOP_TITLE = !y[!gЧёрный рынок!y]
+SHOP_FASTRESPAWN_HAVE = %s У вас уже есть даный предмет!
+SHOP_FASTRESPAWN = Жизнелюбие
+SHOP_FASTRESPAWN_TIP = Респ 30сек
+
+NEXT = Далее
+BACK = Назад
+EXIT = Выход
+
+MODE_0 = !g%s !yВыбран мод < Натиск зомби волн >.
+MODE_1 = !g%s !yВыбран мод < Продержись дольше всех >.
+
+STRIKE_WAVE = !g%s !yВы выдержали удар зомби! !gПолучено %i опыта!y!
+STRIKE_WAVE_HUD = О НЕТ! ЗОМБИ ЗАХВАТИЛИ СЕРВЕР!!!
+STRIKE_WAVE_COUNTER = Сила зомби возросла в %i раз(а)^nДо новой волны: %i
+STRIKE_WAVE_SURVIVE = ТЬМА НАБРАЛАСЬ СИЛЫ!^nВЫЖИВИТЕ ПОД ПОСТОЯННОЙ АТАКОЙ 3 МИНУТЫ!!!^n%s%d:%s%d:%s%d
+STRIKE_WAVE_WIN = ВЫ ПОБЕДИЛИ! ВСЕМ ИГРОКАМ +%i ОПЫТА!!^nВСЕМ ХЛЕБА И ЗРЕЛИЩ
+STRIKE_BOSS_WELCOME = БЕРЕГИТЕСЬ, НАДВИГАЕТСЯ УЖАС!
+STRIKE_BOSS_ANNOUNCER = Для окончания миссии загасите босса!^nЗагашено левых зомби: %i
+XP_HUD = АТАКА БЕЗДНЫ
+
+NRS_SURVIRAL_ROUND_INTRO = Продержитесь как можно дольше! За каждые 30 секунд выдаётся опыт! ( РЕСПАВН ОТКЛЮЧЕН )
+
+MENU_MAIN_GAME_TYPE = Выбери режим игры.
+MENU_MAIN_TITLE = Меню управления
+MENU_MAIN_ITEM_SPAWNS = Меню создания спавнов
+
+MENU_GTYPE_WAVE = Зомби нападют волнами.
+MENU_GTYPE_SURVIRAL = Борьба на выживание.
+
+MENU_GTYPE_WAVE_VOTED = [\r%i\y | \d%i\y ]Зомби нападют волнами.
+MENU_GTYPE_SURVIRAL_VOTED = [\r%i\y | \d%i\y ]Борьба на выживание.
+
+
+
+MENU_SPAWNS_TITLE = Управление спавнами ( Загружено %i/%i )
+MENU_SPAWNS_ITEM_ADD = Добавить спавны..
+MENU_SPAWNS_ITEM_EDIT = Редактировать спавны..
+MENU_SPAWNS_ITEM_SAVE = Сохранить спавны.
+MENU_SPAWNS_ITEM_LOAD = Загрузить спавны.
+MENU_SPAWNS_ITEM_DEL = Удалить спавны
+
+MENU_SPAWNS_ADD_TITLE = Создание спавнов ( Создано %i/%i )
+MENU_SPAWNS_ADD_ITEM_ADD = Создать зомби
+MENU_SPAWNS_ADD_ITEM_ADD_BOSS = Создать босса
+MENU_SPAWNS_ADD_ITEM_DEL = Удалить спавн
+
+NOTICE_MAX_SPAWNS = Максимум спавнов создано!
+NOTICE_SPAWNS_DIST = Нельзя сотворить здесь.
+NOTICE_SPAWNS_NOTVALUE = Нельзя удалить несуществующее.
+NOTICE_SAVESPAWN_COMPLETE = Успешно завершено!
+NOTICE_FILE_EXIT = Вы ещё не создавали спавны..
+NOTICE_LOADSPAWN_COMPLETE = Успешно загружено!
+NOTICE_CREATING_NOW = Функция в разработке..

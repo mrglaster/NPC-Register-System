@@ -1,0 +1,117 @@
+[en]
+
+VOTEBAN_LOL = !g%s !yНедостаточно игроков для активации! ( %i надо )
+VOTEBAN_TITLE = \rХочу забанить.. \y:^n^n
+
+
+ADDED_BONUSES = [ +%i бонус(ов) ]
+REMOVED_BONUSES = [ %i бонус(ов) ]
+
+LA2A_BANK = !y%s !rВ банке !g%i$ / !r%i$ !y!
+LA2A_BONUSES = !y%s !rВ банке !g%i бонусов!y!
+MONEY_SAVED = !y%s !rТы положил на счёт !g%i$!y ( !g%i$ !yстало ).
+
+
+HUD_STATUS = Бонусов: %i^nВремя: %s^nОсталось: %i:%i^nИгроков: %i из %i^nПредмет : %s^nПрочность предмета: %i / %i
+CT_ZOMBI_HUD = %s заражен!!!
+EXIT = Выход
+NEXT = Далее
+BACK = Назад
+
+MENU_MAIN_TITLE = \r.:: Регистрация ::. 
+MENU_MAIN_LOGIN = \rВойти на сервер под своим ником
+MENU_MAIN_TEAMCHOOSE = \y Выбрать команду
+MENU_MAIN_INFO = \y ИНФОРМАЦИЯ
+MENU_MAIN_SHOPMENU3 = \rMAD\yShopmenu
+MENU_MAIN_KICK_UNREG = \w Модерирование
+MENU_MAIN_EVIL_BAN = \w Evil\rBan  \w:D
+
+MENU_SUB_KICK_TITLE = \r.:: Выгнать незарегистрированных ::.
+TYPE_WHO_KICKED_BY_WHO = !y%s !y%s !g был кикнут !r%s!
+
+NICK_LEN = !rМинимальная длина ника !g%d символов!
+SHOW_STATS = !y%s !gТы играешь с нами уже !r%s%d:%s%d:%s%d
+TYPE_PASS_TO_LOGIN = !gНапишите ник и пароль !rчтобы войти на сервер !y( через пробел )
+TYPE_CHOOSE_TEAM = !rВыбери команду за которую хочешь играть
+PASSWORD_LEN = !rИзвините, !yно пароль !gдолжен иметь по крайней мере из !y%d !gсимволов!
+TYPE_BAD_CONNECTION = !rНет соединения с БД..
+TYPE_FORGOTTEN_PASS_LOL = !g%s забыл свой пароль! !rВот крабээ..
+TYPE_ALL_RIGHT = !y%s %s, !gты успешно !rавторизовался !gна сервере.
+REGISTER_PLEASE = !y%s !gПожалуйста, !rзарегистрируйся на сайте!
+NO_NAME_CHANGE = !y%s !rСмена ника запрещена!
+WAIT_CONNECTION = !y%s !rОжидайте соединения с БД ( %i сек )
+
+
+LAITEM_0 = Нет предмета
+LAITEM_1 = Экзоскелет
+LAITEM_2 = Титановый бронежелет
+LAITEM_3 = Бронебойные пули
+LAITEM_4 = Супер ботинки скорости
+LAITEM_5 = Истинный снайпер
+LAITEM_6 = Жажда Знаний
+LAITEM_7 = Дверний том знаний
+LAITEM_8 = Золотой дробовик
+LAITEM_9 = Медпакет
+LAITEM_10 = Сила Ситхов
+LAITEM_11 = Инфекция
+LAITEM_12 = Замораживающая граната
+
+LAHS_0 = Шмяк!
+LAHS_1 = Везунчик!
+LAHS_2 = Оливье из крови!
+LAHS_3 = Охотник за головами!
+LAHS_4 = Мастер..
+HS_CONSTANT = Получи +%d$!
+MENU_SHOPMENU3_TITLE = \rMadShopmenu \dv%s\RБонусы^n
+
+
+
+MENU_SHOP_ARMOR = \w%s\R\y%d
+BOUGHT_ARMOR = !y%s Ты приобрёл [ !gТитановый бронежилет!y ]. !rУрон при попадании по тебе снижен на %d%%.
+
+MENU_SHOP_SUPER_BULLETS = \w%s\R\y%d
+BOUGHT_BULLETS = !y%s Ты приобрёл [ !gБронебойные пули!y ]. !rУрон вашего оружия увеличен в X%d раз.
+
+MENU_FAST_RUN = \w%s\R\y%d
+BOUGHT_RUNNER = !y%s !rТеперь ты бегаешь !gнамного быстрее.
+
+MENU_EXSO = \w%s\R\y%d
+BOUGHT_EXO_1 = !y%s Ты приобрёл [ !gЭкзоскелет!y ]. !rБроня улучшена в %d раз, здоровье в %d раз
+BOUGHT_EXO_2 = !rскорость снижена до %d.
+
+MENU_STEALTH = \w%s\R\y%d
+BOUGHT_STEALTH_1 = !y%s Ты приобрёл [ !gИстинный снайпер!y ]. !rУрон от AWP увеличен в %d раз
+BOUGHT_STEALTH_2 = !rневидимость %d%%.
+
+MENU_XP = \w%s\R\y%d
+BOUGHT_XP = !y%s Ты приобрёл [ !gЖажда знаний!y ]. !rЗа каждого убитого врага +%d опыта.
+
+MENU_TOME = \w%s \R\y%d
+BOUGHT_TOME = !y%s Ты приобрёл [ !gДревний том знаний!y ]. !rПолученно %d опыта.
+
+MENU_M3 = \w%s\r[Noob Power!]\w \R\y%d
+BOUGHT_M3 = !y%s Ты приобрёл [ !gЗолотой Дробовик!y ]. !rОчень мощный!
+
+MENU_MEDKIT = \w%s ( +%i HP & +%i AP )\R\y%i
+MEDKIT_COOLDOWN = !y%s Тебя ещё не отпустило, !rжди !g%i !rсекунд!
+MEDKIT_TOO_ALIVE = !y%s !rТы и так !gздоровенький!
+BOUGHT_HPAP = !y%s Ты приобрёл [ !g%s!y ]. !rНе балуйся, а то от таблеток и умереть можно!
+
+MENU_CLONE = \w%s \r[Star Wars]\R\y%d
+BOUGHT_CLONE = !y%s Ты приобрёл [ !g%s!y ]. !rВся галактика у твоих ног!
+
+MENU_ZOMBIE = \w%s\R\y%d
+BOUGHT_ZOMBIE = !y%s Ты прио.. !gМмм, !rсвежее!g мясо!!!
+
+MENU_FROST = \w%s\R\y%d
+BOUGHT_FROST = !y%s Ты приобрёл [ !g%s!y ]. !rЗаморозит и ударит ( 20-60 дмг )
+
+
+Are_You_Shure = Ты уверен?
+Yes = \rДа, купить \w%s.
+No = \wНет.
+
+TRY_BUY_EXO = !y%s Игроки, купившие [ !gЭкзоскелет!y ] !rне могут!y пользоваться магазином.
+TRY_BUY_SNIPER = !y%s Игроки, купившие [ !gМаскировка + AWP!y ] !rне могут!y пользоваться магазином.
+TRY_BUY_BOUGHT = !y%s !rСразу можно использовать !yтолько один !rпредмет.
+NOT_ENOUGH_BONUSES = !y%s У тебя !rне хватает!g бонусов!y на счету.

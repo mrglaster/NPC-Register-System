@@ -1,0 +1,38 @@
+[en]
+COUNTER_RUS_SEC_1 =  секунду
+COUNTER_RUS_SEC_2 =  секунды
+COUNTER_RUS_SEC_3 =  секунд
+
+LEFT_COUNTER_RUS_SEC_1 =  секунда
+LEFT_COUNTER_RUS_SEC_2 =  секунды
+LEFT_COUNTER_RUS_SEC_3 =  секунд
+
+OSTALOS_1 = осталась
+OSTALOS_2 = осталось
+OSTALOS_3 = осталось
+
+DIFFICULTY_1 = Лёгкая
+DIFFICULTY_2 = Нормальная
+DIFFICULTY_3 = Сложная
+DIFFICULTY_4 = Феерическая
+
+TOCHKA_SINGLE = проходе
+TOCHKA_MULTI = прододах
+
+TOP_TOWER = верхнем
+BOT_TOWER = нижнем
+
+WORD_AND = и
+
+DIRECTOR_NAME = Режиссер
+DIRECTOR_INIT = %s : Ожидание игроков, %s %i %s.^nОценка сложности: %s.
+DIRECTOR_LOBBY = %s : Игроки выбирают уровень сложности..^n%s %i %s.
+DIRECTOR_START = %s : Снимаем кино через %i %s!^nСложность: %s.
+DIRECTOR_GATE_STAGE_1 = %s : Прорыв нечисти в %s
+
+RESPAWN_HUD = На поле битвы через %i %s..
+
+VOTED_ECHO = !g[%s] !team%s !yголосует за !team%s.
+VOTE_HUD_ECHO = Результаты голосования:^n^n%s
+VOTE_FINAL_ONE = Большинство голосов набрала %s сложность.
+VOTE_FINAL_MULTI = Голосование не единогласно, выбор случайной сложности из большинства голосов упал на %s.

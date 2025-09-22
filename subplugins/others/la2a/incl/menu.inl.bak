@@ -1,0 +1,126 @@
+public Menu_New(id)
+{
+	new menuTitle[127], main1[127], error[147], NEXT[20], BACK[20], EXIT[20];
+	
+	if ( iCvar[mode_shop] == 0 )
+	{
+		formatex(menuTitle, charsmax(menuTitle), "%L", id, "SHOP_DISABLED", TITLE);
+		client_print(id, print_chat, menuTitle)	
+		return PLUGIN_CONTINUE;
+	}
+	formatex(menuTitle, charsmax(menuTitle), "%L", id, "MENU_MAIN_TITLE");
+	if ( iEquip[id][exo] )
+	{
+		formatex(error, charsmax(error), "%L", id, "TRY_BUY_EXO", TITLE);
+		colored_message( id, error,4 )
+		return PLUGIN_CONTINUE;
+	} 
+	if ( iEquip[id][stealth] )
+	{
+		formatex(error, charsmax(error), "%L", id, "TRY_BUY_SNIPER", TITLE);
+		colored_message( id, error,4 )
+		return PLUGIN_CONTINUE;
+	}
+	formatex(main1, charsmax(main1), "%L", id, "MENU_MAIN_GO_SHOPPING");
+	formatex(NEXT, charsmax(NEXT), "%L", id, "NEXT");
+	formatex(BACK, charsmax(BACK), "%L", id, "BACK");
+	formatex(EXIT, charsmax(EXIT), "%L", id, "EXIT");
+	new i_Menu = menu_create(menuTitle, "menu_handler2")
+	formatex(menuTitle, charsmax(menuTitle), "%L", id, "MENU_MAIN_TITLE", TITLE);
+	formatex(main1, charsmax(main1), "%L", id, "MENU_MAIN_GO_SHOPPING");
+	menu_additem(i_Menu, main1, "1", 0)
+	if ( iEquip[id][exo] )
+		menu_additem(i_Menu, main1, "0", 0)
+	menu_addblank(i_Menu, 7)
+	menu_addblank(i_Menu, 8)
+	menu_addblank(i_Menu, 9)
+	menu_setprop(i_Menu, MPROP_NEXTNAME, NEXT)
+	menu_setprop(i_Menu, MPROP_BACKNAME, BACK)
+	menu_setprop(i_Menu, MPROP_EXITNAME, EXIT)
+	menu_setprop(i_Menu, MPROP_EXIT, MEXIT_ALL)
+	menu_display(id, i_Menu, 0)
+	return PLUGIN_CONTINUE;
+}
+
+public Show_Shop(id)
+{
+	
+	new menuTitle[127]//, main1[127], main2[127]
+	new main3[127],  main4[127], main5[127],  main6[127],  main7[127], main8[127], main9[127], main10[127], main11[127], NEXT[20], BACK[20], EXIT[20];
+	
+	formatex(menuTitle, charsmax(menuTitle), "%L", id, "MENU_SHOP_TITLE", VERSION);
+	//formatex(main1, charsmax(main1), "%L", id, "MENU_SHOP_FA_LOW", iCvar[fa_low_cost]);
+	//formatex(main2, charsmax(main2), "%L", id, "MENU_SHOP_FA_HIGH", iCvar[fa_high_cost]);
+	formatex(main3, charsmax(main3), "%L", id, "MENU_SHOP_ARMOR", iCvar[shield_cost]);
+	formatex(main4, charsmax(main4), "%L", id, "MENU_SHOP_SUPER_BULLETS", iCvar[bullets_cost]);
+	formatex(main5, charsmax(main5), "%L", id, "MENU_SUPER_GRENADE", iCvar[grenade_cost]);
+	formatex(main6, charsmax(main6), "%L", id, "MENU_LASER", iCvar[bullets_cost]);
+	formatex(main7, charsmax(main7), "%L", id, "MENU_BIG_AMMO", iCvar[clipser_cost] );
+	formatex(main8, charsmax(main8), "%L", id, "MENU_FAST_RUN", iCvar[run_cost] );
+	//formatex(main9, charsmax(main9), "%L", id, "MENU_GRAVITY", iCvar[jump_cost] );
+	formatex(main10, charsmax(main10), "%L", id, "MENU_EXSO",iCvar[exo_cost] );
+	formatex(main11, charsmax(main11), "%L", id, "MENU_STEALTH",  iCvar[stealth_cost]  );
+	formatex(NEXT, charsmax(NEXT), "%L", id, "NEXT");
+	formatex(BACK, charsmax(BACK), "%L", id, "BACK");
+	formatex(EXIT, charsmax(EXIT), "%L", id, "EXIT");
+	new i_Menu = menu_create(menuTitle, "menu_handler")
+	//menu_additem(i_Menu, main1, "1", 0)
+	//menu_additem(i_Menu, main2, "2", 0)
+	menu_additem(i_Menu, main3, "3", 0)
+	menu_additem(i_Menu, main4, "4", 0)
+	menu_additem(i_Menu, main5, "5", 0)
+	menu_additem(i_Menu, main6, "6", 0)
+	menu_additem(i_Menu, main7, "7", 0)
+	menu_additem(i_Menu, main8, "8", 0)
+	//menu_additem(i_Menu, main9, "9", 0)
+	menu_additem(i_Menu, main10, "10", 0)
+	menu_additem(i_Menu, main11, "11", 0)
+	menu_setprop(i_Menu, MPROP_NEXTNAME, NEXT)
+	menu_setprop(i_Menu, MPROP_BACKNAME, BACK)
+	menu_setprop(i_Menu, MPROP_EXITNAME, EXIT)
+	menu_setprop(i_Menu, MPROP_EXIT, MEXIT_ALL)
+	menu_display(id, i_Menu, 0)
+}
+
+public menu_handler(id, menu, item)
+{
+	if (item == MENU_EXIT)
+	{
+		menu_destroy(menu)
+		return PLUGIN_HANDLED
+	}
+
+	new s_Data[6], s_Name[64], i_Access, i_Callback
+	menu_item_getinfo(menu, item, i_Access, s_Data, charsmax(s_Data), s_Name, charsmax(s_Name), i_Callback)
+    
+	new i_Key = str_to_num(s_Data)
+
+	Use_Item ( id, i_Key );
+
+	menu_destroy(menu)
+	return PLUGIN_HANDLED
+}
+
+public menu_handler2(id, menu, item)
+{
+	if (item == MENU_EXIT)
+	{
+		menu_destroy(menu)
+		return PLUGIN_HANDLED
+	}
+
+	new s_Data[6], s_Name[64], i_Access, i_Callback
+	menu_item_getinfo(menu, item, i_Access, s_Data, charsmax(s_Data), s_Name, charsmax(s_Name), i_Callback)
+    
+	new i_Key = str_to_num(s_Data)
+	switch(i_Key)
+	{
+		case 1:
+		{
+			Show_Shop(id)
+		}
+	}
+
+	menu_destroy(menu)
+	return PLUGIN_HANDLED
+}

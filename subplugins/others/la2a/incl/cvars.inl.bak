@@ -1,0 +1,65 @@
+/*
+==========================
+*	Cvars
+==========================
+*/
+
+#define	TASK_SET_VARIABLES	5016
+
+
+public Exec_config()
+{
+	new configsPos[64]
+	get_configsdir(configsPos, 63)
+	server_cmd("exec %s/shop.cfg", configsPos)
+}
+
+public Set_Variables()
+{
+	iCvar[mode_shop] =		get_cvar_num("mode_shop")
+	iCvar[save_points] =		get_cvar_num("save_points")
+	iCvar[advertise_message] =	get_cvar_num("advertise_message")
+	iCvar[suicider_loose_points] =	get_cvar_num("suicider_loose_points")
+	iCvar[killer_bonuspoints] =	get_cvar_num("killer_bonuspoints")
+	iCvar[const_health] =		get_cvar_num("const_health")
+	iCvar[fa_low_heal] =		get_cvar_num("fa_low_heal")
+	iCvar[fa_low_cost] =		get_cvar_num("fa_low_cost")
+	iCvar[fa_high_heal] =		get_cvar_num("fa_high_heal");
+	iCvar[fa_high_cost] =		get_cvar_num("fa_high_cost");
+	iCvar[shield_reduce] =		get_cvar_num("shield_reduce");
+	iCvar[shield_cost] =		get_cvar_num("shield_cost");
+	iCvar[bullets_damage] =		get_cvar_num("bullets_damage");
+	iCvar[bullets_cost] =		get_cvar_num("bullets_cost");
+	iCvar[grenade_damage] =		get_cvar_num("grenade_damage");
+	iCvar[grenade_cost] =		get_cvar_num("grenade_cost");
+	iCvar[grenade_counter] =		get_cvar_num("grenade_counter");
+	iCvar[laser_counter] =		get_cvar_num("laser_counter");
+	iCvar[laser_cost] =		get_cvar_num("laser_cost");
+	iCvar[laser_sets] =		get_cvar_num("laser_sets");
+	iCvar[laser_health] =		get_cvar_num("laser_health");
+	iCvar[laser_damage] =		get_cvar_num("laser_damage");
+	iCvar[clipser_increase] =	get_cvar_num("clipser_increase");
+	iCvar[clipser_cost] =		get_cvar_num("clipser_cost");
+	iCvar[run_factor] =		get_cvar_num("run_factor");
+	iCvar[run_cost] =		get_cvar_num("run_cost");
+	iCvar[jump_cost] =		get_cvar_num("jump_cost"); 
+	iCvar[exo_cost] =		get_cvar_num("exo_cost"); 
+	iCvar[exo_hp_factor] =		get_cvar_num("exo_hp_factor"); 
+	iCvar[exo_ap_factor] =		get_cvar_num("exo_ap_factor"); 
+	iCvar[exo_weapon] =		get_cvar_num("exo_weapon"); 
+	iCvar[exo_speed] =		get_cvar_num("exo_speed"); 
+	iCvar[exo_mp5_bullet] =		get_cvar_num("exo_mp5_bullet"); 
+	iCvar[exo_mp5_damage] =		get_cvar_num("exo_mp5_damage"); 
+	iCvar[exo_m4_damage] =		get_cvar_num("exo_m4_damage");   
+	iCvar[stealth_persent] =		get_cvar_num("stealth_persent");  
+	iCvar[stealth_awp_dmg] =		get_cvar_num("stealth_awp_dmg");  
+	iCvar[stealth_move_deffusion] =	get_cvar_num("stealth_move_deffusion");  
+	iCvar[stealth_cost] =		get_cvar_num("stealth_cost");  
+	iCvar[damage_bonuses] =		get_cvar_num("damage_bonuses");  
+	iCvar[damage_bonuses_to_give] =	get_cvar_num("damage_bonuses_to_give");
+	iCvar[damage_bonuses] =		get_cvar_num("damage_bonuses");  
+	iCvar[damage_bonuses_to_give] =	get_cvar_num("damage_bonuses_to_give");
+	
+	
+	server_cmd("sv_maxspeed 1000")
+}

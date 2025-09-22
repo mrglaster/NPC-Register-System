@@ -1,0 +1,140 @@
+#include <amxmodx>
+#include <hamsandwich>
+#include <fakemeta_util>
+#include <engine>
+#include <nrs_main>
+#include <nrs_const>
+
+
+#define	CLASS_NAME				"npc_frostbolt_missike"
+#define	CLASS_TIP				"FrostBolt for mage"
+#define NPC_HEALTH 				1.0
+#define NPC_SPEED 				100.0
+#define NPC_GRAVITY 				0.5
+#define NPC_ATTACK 				1.0
+#define NPC_DEFENCE 				1.0
+#define NPC_HEDEFENCE 				0.0
+#define NPC_HITSPEED 				0.0
+#define NPC_HITDELAY				0.0
+#define NPC_REGENDLY				0.0
+#define NPC_HITREGENDLY				0.0
+#define NPC_KNOCKBACK				0.0
+#define NPC_ANI_DEATH_HEADSHOT			0.0
+#define NPC_ANI_DEATH_NORMAL_SIMPLE 		0.0
+#define NPC_ANI_DEATH_NORMAL_BACK		0.0
+#define NPC_ANI_DEATH_NORMAL_FORWARD 		0.0
+#define NPC_ANI_DEATH_NORMAL_SPECIAL 		0.0
+#define NPC_ANI_ATTACKED			0.0
+#define NPC_ANI_IDLE				0.0
+#define NPC_ANI_MADNESS				0.0
+#define NPC_ANI_ATTACK				0.0
+#define NPC_ANI_RUN				0.0
+#define NPC_ANI_WALK				0.0
+#define NPC_ANI_JUMP				0.0
+#define NPC_EVENT				5.0
+#define NPC_ATTACK_RELOADING			0.1
+#define NPC_ATTACK_RELOADING_WAITTIME		0.1
+
+
+new g_class_modelindex
+new g_class_pmodel[164] = "models/1234r.mdl"
+
+
+stock ChatColor(const id, const input[], any:...)
+{
+	new count = 1, players[32]
+	static msg[191]
+	vformat(msg, 190, input, 3)
+    
+	replace_all(msg, 190, "!g", "^4") 
+	replace_all(msg, 190, "!y", "^1") 
+	replace_all(msg, 190, "!r", "^3") 
+	replace_all(msg, 190, "!b", "^0")
+    
+	if (id) players[0] = id; else get_players(players, count, "ch")
+	{
+		for (new i = 0; i < count; i++)
+		{
+			if (is_user_connected(players[i]))
+			{
+				message_begin(MSG_ONE_UNRELIABLE, get_user_msgid("SayText"), {0,0,0}, players[i])
+				write_byte(players[i]);
+				write_string(msg);
+				message_end();
+			}
+		}
+	}
+}
+
+
+new g_npc_id, g_spr_trail
+
+public plugin_init() 
+{         
+	register_plugin("L4D : NPC Frostbolt Missile","1.0","Good_Hash")
+}
+
+
+
+
+public event_npc_init(ent)
+{
+	if ( !pev_valid(ent) )
+		return;
+	if ( get_npc_id(ent) == g_npc_id )
+	{
+		set_npc_events(ent, EVENT_MISSILE)
+		message_begin(MSG_BROADCAST, SVC_TEMPENTITY)
+		write_byte(TE_BEAMFOLLOW) // TE id
+		write_short(ent) // entity:attachment to follow
+		write_short(g_spr_trail) // sprite index
+		write_byte(25) // life in 0.1's
+		write_byte(15) // line width in 0.1's
+		write_byte(0) // r
+		write_byte(0) // g
+		write_byte(255) // b
+		write_byte(200) // brightness
+		message_end()	
+	}
+}
+
+
+public plugin_precache()
+{
+	g_class_modelindex = precache_model(g_class_pmodel);
+	g_spr_trail = engfunc(EngFunc_PrecacheModel,"sprites/xbeam3.spr")
+	
+	g_npc_id = register_npc(CLASS_NAME, CLASS_TIP)
+
+	if(g_npc_id != -1)
+	{
+		set_npc_data(g_npc_id, DATA_HEALTH, NPC_HEALTH)
+		set_npc_data(g_npc_id, DATA_SPEED, NPC_SPEED)
+		set_npc_data(g_npc_id, DATA_ATTACK, NPC_ATTACK)
+		set_npc_data(g_npc_id, DATA_DEFENCE, NPC_DEFENCE)
+		set_npc_data(g_npc_id, DATA_HEDEFENCE, NPC_HEDEFENCE)
+		set_npc_data(g_npc_id, DATA_HITSPEED, NPC_HITSPEED)
+		set_npc_data(g_npc_id, DATA_HITDELAY, NPC_HITDELAY)
+		set_npc_data(g_npc_id, DATA_REGENDLY, NPC_REGENDLY)
+		set_npc_data(g_npc_id, DATA_HITREGENDLY, NPC_HITREGENDLY)
+		set_npc_data(g_npc_id, DATA_KNOCKBACK, NPC_KNOCKBACK)
+		set_npc_data(g_npc_id, DATA_ANI_DEATH_HEADSHOT, NPC_ANI_DEATH_HEADSHOT)
+		set_npc_data(g_npc_id, DATA_ANI_DEATH_NORMAL_SIMPLE, NPC_ANI_DEATH_NORMAL_SIMPLE)
+		set_npc_data(g_npc_id, DATA_ANI_DEATH_NORMAL_BACK, NPC_ANI_DEATH_NORMAL_BACK)
+		set_npc_data(g_npc_id, DATA_ANI_DEATH_NORMAL_FORWARD, NPC_ANI_DEATH_NORMAL_FORWARD)
+		set_npc_data(g_npc_id, DATA_ANI_DEATH_NORMAL_SPECIAL, NPC_ANI_DEATH_NORMAL_SPECIAL)
+		set_npc_data(g_npc_id, DATA_ANI_ATTACKED, NPC_ANI_ATTACKED)
+		set_npc_data(g_npc_id, DATA_ANI_IDLE, NPC_ANI_IDLE)
+		set_npc_data(g_npc_id, DATA_ANI_MADNESS, NPC_ANI_MADNESS)
+		set_npc_data(g_npc_id, DATA_ANI_ATTACK, NPC_ANI_ATTACK)
+		set_npc_data(g_npc_id, DATA_ANI_RUN, NPC_ANI_RUN)
+		set_npc_data(g_npc_id, DATA_ANI_WALK, NPC_ANI_WALK)
+		set_npc_data(g_npc_id, DATA_EVENT, NPC_EVENT)
+		set_npc_data(g_npc_id, DATA_ATTACK_RELOADING, NPC_ATTACK_RELOADING)
+		set_npc_data(g_npc_id, DATA_MODEL_INDEX, float(g_class_modelindex))
+		set_npc_data(g_npc_id, DATA_ATTACK_WAITTIME, NPC_ATTACK_RELOADING_WAITTIME)
+		set_npc_data(g_npc_id, DATA_MATERIAL, MATERIAL_MISSILE)
+		
+		set_npc_model(g_npc_id, g_class_pmodel)
+	}
+}

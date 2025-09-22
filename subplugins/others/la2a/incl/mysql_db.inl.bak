@@ -1,0 +1,16 @@
+/*
+==========================
+*	Cvars
+==========================
+*/
+
+#define	TASK_SET_VARIABLES	5016
+
+
+public Set_Variables()
+{
+	iCvar[la2_host] =		get_cvar_num("la2_host")
+	iCvar[la2_user] =		get_cvar_num("la2_user")
+	iCvar[la2_pass] =		get_cvar_num("la2_pass")
+	iCvar[la2_bd] =			get_cvar_num("la2_bd")
+}
